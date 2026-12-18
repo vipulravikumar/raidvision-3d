@@ -1,0 +1,20 @@
+{
+  "name": "raidvision-3d",
+  "version": "3.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node scripts/test-all.mjs"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "chart.js": "^4.6.2",
+    "three": "^0.187.0"
+  },
+  "description": "Interactive 3D RAID storage infrastructure, server hardware assembly, HDD mechanics, fault diagnosis, adaptive CPU-GPU recovery and graphics performance evaluation"
+}

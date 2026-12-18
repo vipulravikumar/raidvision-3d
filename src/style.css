@@ -1,0 +1,382 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080e1a;
+  color: #e2e8f0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 32px;
+  border-bottom: 1px solid #263449;
+  background: #0f172a;
+}
+
+h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+h1 span {
+  color: #38bdf8;
+}
+
+header p {
+  color: #94a3b8;
+  margin: 8px 0 0;
+  font-size: 13px;
+}
+
+.online {
+  color: #22c55e;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  gap: 20px;
+  padding: 24px;
+}
+
+.viewport, .panel, .metric {
+  background: #0f172a;
+  border: 1px solid #263449;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.viewport-title {
+  padding: 18px;
+  color: #94a3b8;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+}
+
+#scene {
+  width: 100%;
+  height: 520px;
+}
+
+#scene canvas {
+  display: block;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  padding: 18px;
+  font-size: 12px;
+}
+
+.panel {
+  padding: 20px;
+}
+
+h2 {
+  font-size: 18px;
+  margin-top: 0;
+}
+
+h3 {
+  font-size: 13px;
+  color: #94a3b8;
+  margin-top: 24px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+button, select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 7px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: white;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+button {
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover:not(:disabled) {
+  background: #334155;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.fail {
+  background: #450a0a;
+  border-color: #7f1d1d;
+  color: #fca5a5;
+}
+
+.recover {
+  background: #14532d;
+  border-color: #166534;
+  color: #bbf7d0;
+}
+
+#status {
+  padding: 14px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.healthy {
+  background: #052e16;
+  color: #4ade80;
+}
+
+.warning {
+  background: #422006;
+  color: #fbbf24;
+}
+
+.critical {
+  background: #450a0a;
+  color: #f87171;
+}
+
+#log {
+  max-height: 130px;
+  overflow-y: auto;
+  font-size: 11px;
+  line-height: 1.8;
+  color: #94a3b8;
+}
+
+#log div {
+  border-bottom: 1px solid #263449;
+  padding: 5px 0;
+}
+
+.metrics {
+  padding: 0 24px 24px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.metric {
+  padding: 22px;
+}
+
+.metric small {
+  color: #94a3b8;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.metric strong {
+  display: block;
+  font-size: 24px;
+  color: #38bdf8;
+  margin-top: 12px;
+}
+
+footer {
+  text-align: center;
+  color: #64748b;
+  font-size: 12px;
+  padding: 20px;
+}
+
+@media (max-width: 850px) {
+  .layout {
+      grid-template-columns: 1fr;
+  }
+
+  .metrics {
+      grid-template-columns: repeat(2, 1fr);
+  }
+
+  #scene {
+      height: 400px;
+  }
+}
+
+/* PAGP Performance Dashboard */
+
+.performance-panel {
+  margin: 0 24px 24px;
+  padding: 24px;
+  border: 1px solid #263449;
+  border-radius: 12px;
+  background: #0f172a;
+}
+
+.performance-panel h2 {
+  font-size: 22px;
+  color: #38bdf8;
+}
+
+.benchmark-description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #94a3b8;
+  margin-bottom: 24px;
+}
+
+.performance-panel select {
+  max-width: 350px;
+  display: block;
+}
+
+.benchmark-btn {
+  background: #1e3a8a;
+  border-color: #2563eb;
+  color: #bfdbfe;
+  font-weight: bold;
+}
+
+.performance-panel .benchmark-btn {
+  max-width: 350px;
+}
+
+.benchmark-btn:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.benchmark-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.benchmark-status {
+  padding: 16px;
+  margin-top: 20px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+@media (max-width: 850px) {
+  .benchmark-grid {
+      grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Performance and recovery visualization */
+
+.chart-container {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  margin-top: 24px;
+}
+
+#performance-insight {
+  padding: 18px;
+  margin-top: 20px;
+  background: #172554;
+  border: 1px solid #1e40af;
+  border-radius: 8px;
+  color: #bfdbfe;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.recovery-heading {
+  margin-top: 36px;
+}
+
+#recovery-explanation {
+  color: #94a3b8;
+  font-size: 14px;
+  line-height: 1.8;
+  overflow-x: auto;
+}
+
+.xor-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+.xor-table th,
+.xor-table td {
+  text-align: center;
+  padding: 16px;
+  border-bottom: 1px solid #334155;
+}
+
+.xor-table th {
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+.xor-table tr:hover {
+  background: #1e293b;
+}
+
+.result-value {
+  color: #4ade80;
+  font-weight: bold;
+}
+
+/* Adaptive recovery button */
+
+.auto-recover {
+  background: #581c87;
+  border-color: #9333ea;
+  color: #f3e8ff;
+  font-weight: bold;
+}
+
+.auto-recover:hover:not(:disabled) {
+  background: #7e22ce;
+}
+
+/* Comparative experiment dashboard */
+
+#experiment-table {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+#experiment-table table {
+  min-width: 950px;
+}
+
+#experiment-chart-container {
+  position: relative;
+  width: 100%;
+  height: 360px;
+  margin-top: 25px;
+}
+
+#experiment-btn {
+  background: #581c87;
+  border-color: #9333ea;
+  color: #f3e8ff;
+}
+
+#export-btn {
+  background: #14532d;
+  border-color: #166534;
+  color: #bbf7d0;
+}

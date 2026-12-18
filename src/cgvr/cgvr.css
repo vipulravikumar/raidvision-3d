@@ -1,0 +1,1569 @@
+.dc-panel {
+    margin: 24px;
+    padding: 22px;
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 14px;
+}
+
+.dc-panel[hidden] {
+    display: none;
+}
+
+.dc-heading h2 {
+    font-size: 24px;
+    color: #7dd3fc;
+    margin: 0;
+}
+
+.dc-heading p {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.dc-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.dc-toolbar button {
+    width: auto;
+    flex: 1;
+    min-width: 120px;
+    margin: 0;
+    background: #172b45;
+    border: 1px solid #365675;
+    color: #e2e8f0;
+    cursor: pointer;
+}
+
+#dc-toggle {
+    display: block;
+    margin-top: 14px;
+    margin-bottom: 0;
+    background: #155e75;
+    color: #ffffff;
+    letter-spacing: 0;
+    font-weight: bold;
+}
+
+#dc-surface {
+    height: 580px;
+    width: 100%;
+    background: #08111f;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#dc-surface canvas {
+    display: block;
+    outline: none;
+    touch-action: none;
+}
+
+.dc-information {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.dc-information > div {
+    padding: 16px;
+    background: #111d30;
+    border: 1px solid #334155;
+    border-radius: 8px;
+}
+
+.dc-information small {
+    display: block;
+    color: #94a3b8;
+    font-size: 10px;
+    margin-bottom: 8px;
+}
+
+.dc-information strong {
+    color: #38bdf8;
+    font-size: 18px;
+}
+
+#dc-inspector {
+    padding: 16px;
+    margin-top: 16px;
+    background: #111d30;
+    border-left: 3px solid #38bdf8;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #e2e8f0;
+}
+
+.dc-help {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #94a3b8;
+}
+
+@media (max-width: 700px) {
+    .dc-information {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #dc-surface {
+        height: 420px;
+    }
+
+    .dc-panel {
+        margin: 12px;
+        padding: 12px;
+    }
+}
+
+/* Stage 2: Advanced 3D Disk Inspection */
+
+.di-panel {
+    margin-top: 24px;
+    padding: 20px;
+    background: #0b1424;
+    border: 1px solid #365675;
+    border-radius: 12px;
+    color: #e2e8f0;
+}
+
+.di-panel[hidden] {
+    display: none;
+}
+
+.di-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.di-heading h2 {
+    font-size: 21px;
+    color: #7dd3fc;
+    margin: 0;
+}
+
+.di-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 16px 0;
+}
+
+.di-panel button {
+    width: auto;
+    padding: 10px 16px;
+    margin: 0;
+    background: #183550;
+    border: 1px solid #365675;
+    color: #e2e8f0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.di-toolbar button {
+    flex: 1;
+}
+
+#di-explode {
+    background: #155e75;
+}
+
+#di-close {
+    background: #7f1d1d;
+}
+
+.di-slider-label {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 18px 0;
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+#di-slider {
+    flex: 1;
+    accent-color: #38bdf8;
+}
+
+#di-percentage {
+    min-width: 42px;
+    color: #38bdf8;
+}
+
+#di-surface {
+    width: 100%;
+    height: 600px;
+    background: #08111f;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#di-surface canvas {
+    display: block;
+    touch-action: none;
+}
+
+.di-select-label {
+    display: block;
+    margin-top: 18px;
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+#di-components {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 10px;
+    background: #172b45;
+    color: #e2e8f0;
+    border: 1px solid #365675;
+    border-radius: 6px;
+}
+
+#di-description {
+    margin: 12px 0;
+    padding: 15px;
+    line-height: 1.6;
+    font-size: 13px;
+    background: #111d30;
+    border-left: 3px solid #38bdf8;
+}
+
+.di-panel h3 {
+    margin-top: 24px;
+    color: #7dd3fc;
+}
+
+#di-status {
+    padding: 12px;
+    font-size: 13px;
+    background: #111d30;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.di-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.di-table th,
+.di-table td {
+    padding: 12px;
+    border: 1px solid #334155;
+    text-align: center;
+}
+
+.di-table th {
+    background: #172b45;
+    color: #7dd3fc;
+}
+
+.di-table td {
+    color: #e2e8f0;
+}
+
+.di-note {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #94a3b8;
+    margin-top: 12px;
+}
+
+.dc-toolbar button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+    #di-surface {
+        height: 400px;
+    }
+
+    .di-panel {
+        padding: 12px;
+    }
+}
+
+
+/* Stage 3: Instanced Storage Visualization */
+
+.bv-panel {
+    margin-top: 24px;
+    padding: 20px;
+    background: #0b1424;
+    border: 1px solid #365675;
+    border-radius: 12px;
+    color: #e2e8f0;
+}
+
+.bv-panel[hidden] {
+    display: none;
+}
+
+.bv-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.bv-heading h2 {
+    color: #7dd3fc;
+    font-size: 21px;
+    margin: 0;
+}
+
+.bv-subtitle {
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.bv-toolbar {
+    display: flex;
+    align-items: end;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.bv-toolbar label {
+    flex: 1;
+    min-width: 150px;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.bv-toolbar select {
+    width: 100%;
+    display: block;
+    margin-top: 8px;
+    padding: 10px;
+    color: #e2e8f0;
+    background: #172b45;
+    border: 1px solid #365675;
+    border-radius: 6px;
+}
+
+.bv-panel button {
+    width: auto;
+    margin: 0;
+    padding: 11px 15px;
+    background: #183550;
+    border: 1px solid #365675;
+    color: #e2e8f0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#bv-close {
+    background: #7f1d1d;
+}
+
+#bv-surface {
+    height: 620px;
+    width: 100%;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #08111f;
+}
+
+#bv-surface canvas {
+    display: block;
+    touch-action: none;
+}
+
+.bv-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.bv-stats > div {
+    padding: 15px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    background: #111d30;
+}
+
+.bv-stats small {
+    display: block;
+    font-size: 10px;
+    color: #94a3b8;
+    margin-bottom: 8px;
+}
+
+.bv-stats strong {
+    color: #38bdf8;
+    font-size: 18px;
+}
+
+.bv-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 20px 0;
+    font-size: 12px;
+}
+
+.bv-legend span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.bv-legend i {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    display: inline-block;
+}
+
+#bv-information {
+    padding: 15px;
+    background: #111d30;
+    border-left: 3px solid #38bdf8;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+
+    .bv-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #bv-surface {
+        height: 420px;
+    }
+
+    .bv-panel {
+        padding: 12px;
+    }
+}
+
+
+/* Stage 4: Interactive clipping and block inspection */
+
+.vi-toolbar,
+.vi-inspector {
+    margin: 18px 0;
+    padding: 18px;
+    border: 1px solid #365675;
+    border-radius: 10px;
+    background: #101d30;
+    color: #e2e8f0;
+}
+
+.vi-toolbar h3,
+.vi-inspector h3 {
+    color: #7dd3fc;
+    font-size: 17px;
+    margin: 0 0 16px;
+}
+
+.vi-controls,
+.vi-search {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 16px;
+}
+
+.vi-controls label,
+.vi-search label {
+    flex: 1;
+    min-width: 145px;
+    font-size: 12px;
+    color: #cbd5e1;
+}
+
+.vi-controls select,
+.vi-search input[type="number"] {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 8px;
+    padding: 10px;
+    border: 1px solid #365675;
+    border-radius: 6px;
+    background: #172b45;
+    color: #e2e8f0;
+}
+
+#vi-position {
+    display: block;
+    width: 100%;
+    accent-color: #38bdf8;
+    margin-top: 10px;
+}
+
+#vi-position-label {
+    color: #38bdf8;
+    font-size: 12px;
+}
+
+.vi-controls .vi-check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 0 1 auto;
+    padding-bottom: 12px;
+}
+
+.vi-check input {
+    accent-color: #38bdf8;
+}
+
+#vi-clipping-info,
+.vi-help {
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+#vi-selection,
+#vi-explanation {
+    margin-top: 16px;
+    padding: 14px;
+    background: #0b1424;
+    border-left: 3px solid #38bdf8;
+    color: #e2e8f0;
+    font-size: 13px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.vi-table-wrap {
+    overflow-x: auto;
+}
+
+.vi-table {
+    margin-top: 16px;
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.vi-table th,
+.vi-table td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #334155;
+    white-space: nowrap;
+}
+
+.vi-table th {
+    background: #172b45;
+    color: #7dd3fc;
+}
+
+.vi-selected {
+    background: #164e63;
+}
+
+#vi-find {
+    background: #155e75;
+}
+
+#vi-clear,
+#vi-reset {
+    background: #334155;
+}
+
+@media (max-width: 700px) {
+
+    .vi-toolbar,
+    .vi-inspector {
+        padding: 12px;
+    }
+
+    .vi-controls label,
+    .vi-search label {
+        min-width: 120px;
+    }
+}
+
+
+/* Stage 5: Recovery Flow and Heatmap */
+
+.rf-panel {
+    margin-top: 24px;
+    padding: 20px;
+    background: #0b1424;
+    border: 1px solid #365675;
+    border-radius: 12px;
+    color: #e2e8f0;
+}
+
+.rf-panel[hidden] {
+    display: none;
+}
+
+.rf-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.rf-heading h2 {
+    margin: 0;
+    color: #7dd3fc;
+    font-size: 22px;
+}
+
+.rf-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.rf-panel button {
+    width: auto;
+    margin: 0;
+    padding: 11px 15px;
+    color: #e2e8f0;
+    background: #183550;
+    border: 1px solid #365675;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.rf-panel button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#rf-close {
+    background: #7f1d1d;
+}
+
+#rf-replay {
+    background: #155e75;
+}
+
+.rf-toolbar label {
+    flex: 1;
+    min-width: 140px;
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+#rf-disk {
+    display: block;
+    width: 100%;
+    margin-top: 7px;
+    padding: 10px;
+    background: #172b45;
+    color: #e2e8f0;
+    border: 1px solid #365675;
+    border-radius: 6px;
+}
+
+#rf-surface {
+    width: 100%;
+    height: 620px;
+    overflow: hidden;
+    background: #08111f;
+    border: 1px solid #334155;
+    border-radius: 10px;
+}
+
+#rf-surface canvas {
+    display: block;
+    touch-action: none;
+}
+
+.rf-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 16px 0;
+}
+
+.rf-stats > div {
+    padding: 15px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    background: #111d30;
+}
+
+.rf-stats small {
+    display: block;
+    color: #94a3b8;
+    font-size: 10px;
+    margin-bottom: 8px;
+}
+
+.rf-stats strong {
+    font-size: 17px;
+    color: #38bdf8;
+}
+
+.rf-progress {
+    height: 10px;
+    background: #243449;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#rf-progress-bar {
+    width: 0;
+    height: 100%;
+    background: linear-gradient(
+        90deg, #0ea5e9, #22c55e
+    );
+}
+
+#rf-phase,
+#rf-region-info {
+    margin-top: 14px;
+    padding: 14px;
+    background: #111d30;
+    border-left: 3px solid #38bdf8;
+    line-height: 1.7;
+    font-size: 13px;
+}
+
+.rf-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.rf-legend span {
+    display: flex;
+    gap: 7px;
+    align-items: center;
+    font-size: 12px;
+}
+
+.rf-legend i {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+}
+
+.rf-note {
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+@media (max-width: 700px) {
+
+    .rf-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #rf-surface {
+        height: 420px;
+    }
+
+    .rf-panel {
+        padding: 12px;
+    }
+}
+
+
+/* Stage 6: Historical Storage Replay */
+
+.hv-panel {
+    margin-top: 24px;
+    padding: 20px;
+    background: #0b1424;
+    border: 1px solid #365675;
+    border-radius: 12px;
+    color: #e2e8f0;
+}
+
+.hv-panel[hidden] {
+    display: none;
+}
+
+.hv-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hv-heading h2 {
+    margin: 0;
+    color: #7dd3fc;
+    font-size: 22px;
+}
+
+.hv-controls,
+.hv-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.hv-panel button,
+.hv-panel select {
+    width: auto;
+    margin: 0;
+    padding: 10px 14px;
+    border: 1px solid #365675;
+    border-radius: 6px;
+    background: #183550;
+    color: #e2e8f0;
+    cursor: pointer;
+}
+
+#hv-play {
+    background: #166534;
+    min-width: 85px;
+}
+
+#hv-close,
+#hv-clear {
+    background: #7f1d1d;
+}
+
+#hv-export {
+    background: #155e75;
+}
+
+#hv-slider {
+    display: block;
+    width: 100%;
+    accent-color: #38bdf8;
+}
+
+#hv-position {
+    color: #7dd3fc;
+    margin: 12px 0;
+    font-size: 13px;
+}
+
+#hv-surface {
+    width: 100%;
+    height: 520px;
+    overflow: hidden;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    background: #08111f;
+}
+
+#hv-surface canvas {
+    display: block;
+    touch-action: none;
+}
+
+.hv-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 16px 0;
+}
+
+.hv-legend span {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 12px;
+}
+
+.hv-legend i {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+}
+
+.hv-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 16px 0;
+}
+
+.hv-stats > div {
+    padding: 15px;
+    background: #111d30;
+    border: 1px solid #334155;
+    border-radius: 8px;
+}
+
+.hv-stats small {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 10px;
+    color: #94a3b8;
+}
+
+.hv-stats strong {
+    font-size: 18px;
+    color: #38bdf8;
+}
+
+#hv-details {
+    padding: 15px;
+    background: #111d30;
+    border-left: 3px solid #38bdf8;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.hv-table-wrap {
+    max-height: 350px;
+    overflow: auto;
+    border: 1px solid #334155;
+    border-radius: 8px;
+}
+
+.hv-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.hv-table th,
+.hv-table td {
+    padding: 12px;
+    border: 1px solid #334155;
+    text-align: left;
+}
+
+.hv-table th {
+    position: sticky;
+    top: 0;
+    background: #172b45;
+    color: #7dd3fc;
+}
+
+.hv-table tbody tr {
+    cursor: pointer;
+}
+
+.hv-table tbody tr:hover {
+    background: #183550;
+}
+
+.hv-selected {
+    background: #164e63;
+}
+
+.hv-note {
+    font-size: 12px;
+    color: #94a3b8;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+
+    .hv-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #hv-surface {
+        height: 380px;
+    }
+
+    .hv-panel {
+        padding: 12px;
+    }
+}
+
+
+/* Stage 7: Graphics Performance Laboratory */
+
+.gb-panel {
+    margin-top: 24px;
+    padding: 20px;
+    background: #0b1424;
+    border: 1px solid #365675;
+    border-radius: 12px;
+    color: #e2e8f0;
+}
+
+.gb-panel[hidden] {
+    display: none;
+}
+
+.gb-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.gb-heading h2 {
+    color: #7dd3fc;
+    font-size: 22px;
+    margin: 0;
+}
+
+.gb-panel h3 {
+    color: #7dd3fc;
+    font-size: 18px;
+    margin-top: 24px;
+}
+
+.gb-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.gb-panel button {
+    width: auto;
+    padding: 11px 15px;
+    margin: 0;
+    border: 1px solid #365675;
+    background: #183550;
+    border-radius: 6px;
+    color: #e2e8f0;
+    cursor: pointer;
+}
+
+.gb-panel button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#gb-run {
+    background: #166534;
+}
+
+#gb-close,
+#gb-cancel {
+    background: #7f1d1d;
+}
+
+#gb-export {
+    background: #155e75;
+}
+
+.gb-progress {
+    height: 10px;
+    border-radius: 8px;
+    background: #243449;
+    overflow: hidden;
+}
+
+#gb-progress-bar {
+    width: 0;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #0ea5e9,
+        #22c55e
+    );
+}
+
+#gb-status {
+    padding: 14px;
+    margin: 14px 0;
+    border-left: 3px solid #38bdf8;
+    background: #111d30;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+#gb-surface {
+    width: 100%;
+    max-width: 960px;
+    margin: auto;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #08111f;
+    border: 1px solid #334155;
+    border-radius: 10px;
+}
+
+#gb-surface canvas {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+.gb-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 16px 0;
+}
+
+.gb-stats > div {
+    padding: 15px;
+    background: #111d30;
+    border: 1px solid #334155;
+    border-radius: 8px;
+}
+
+.gb-stats small {
+    display: block;
+    font-size: 10px;
+    margin-bottom: 8px;
+    color: #94a3b8;
+}
+
+.gb-stats strong {
+    color: #38bdf8;
+    font-size: 17px;
+}
+
+.gb-table-wrap {
+    overflow: auto;
+    max-height: 450px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+}
+
+.gb-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.gb-table th,
+.gb-table td {
+    padding: 12px;
+    border: 1px solid #334155;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.gb-table th {
+    position: sticky;
+    top: 0;
+    background: #172b45;
+    color: #7dd3fc;
+}
+
+.gb-table tbody tr:nth-child(even) {
+    background: #111d30;
+}
+
+#gb-analysis {
+    background: #111d30;
+    border-left: 3px solid #22c55e;
+    padding: 15px;
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+.gb-note {
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+
+    .gb-panel {
+        padding: 12px;
+    }
+
+    .gb-stats {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+
+/* Stage 9: Interactive Hardware Assembly */
+
+.ha-panel {
+    margin-top: 24px;
+    padding: 20px;
+    background: #0b1424;
+    border: 1px solid #365675;
+    border-radius: 12px;
+    color: #e2e8f0;
+}
+
+.ha-panel[hidden] {
+    display: none;
+}
+
+.ha-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.ha-heading h2 {
+    color: #7dd3fc;
+    font-size: 22px;
+    margin: 0;
+}
+
+.ha-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 18px 0;
+}
+
+.ha-panel button {
+    width: auto;
+    padding: 10px 15px;
+    margin: 0;
+    background: #183550;
+    color: #e2e8f0;
+    border: 1px solid #365675;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.ha-panel button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#ha-close,
+#ha-reset {
+    background: #7f1d1d;
+}
+
+#ha-mount,
+#ha-test {
+    background: #166534;
+}
+
+#ha-data {
+    background: #1e40af;
+}
+
+#ha-power {
+    background: #854d0e;
+}
+
+#ha-surface {
+    width: 100%;
+    height: 650px;
+    overflow: hidden;
+    background: #08111f;
+    border: 1px solid #334155;
+    border-radius: 10px;
+}
+
+#ha-surface canvas {
+    display: block;
+    touch-action: none;
+}
+
+.ha-slider {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 16px;
+    background: #111d30;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+#ha-insertion {
+    flex: 1;
+    min-width: 120px;
+    accent-color: #38bdf8;
+}
+
+#ha-percent {
+    color: #38bdf8;
+    min-width: 48px;
+}
+
+.ha-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.ha-stats > div {
+    padding: 15px;
+    background: #111d30;
+    border: 1px solid #334155;
+    border-radius: 8px;
+}
+
+.ha-stats small {
+    display: block;
+    font-size: 10px;
+    color: #94a3b8;
+    margin-bottom: 8px;
+}
+
+.ha-stats strong {
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+#ha-instruction,
+#ha-result,
+#ha-live,
+#ha-description {
+    padding: 15px;
+    margin: 12px 0;
+    background: #111d30;
+    border-left: 3px solid #38bdf8;
+    line-height: 1.7;
+    font-size: 13px;
+}
+
+#ha-result:empty {
+    display: none;
+}
+
+#ha-instruction {
+    color: #7dd3fc;
+    font-weight: bold;
+}
+
+#ha-components {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background: #172b45;
+    color: #e2e8f0;
+    border: 1px solid #365675;
+    border-radius: 6px;
+}
+
+.ha-panel h3 {
+    color: #7dd3fc;
+    margin-top: 24px;
+}
+
+.ha-legend {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    font-size: 12px;
+    margin: 18px 0;
+}
+
+.ha-note {
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+
+    .ha-panel {
+        padding: 12px;
+    }
+
+    #ha-surface {
+        height: 420px;
+    }
+
+    .ha-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* Stage 10: Interactive HDD Mechanics */
+
+.hm-panel {
+    margin: 20px 0;
+    padding: 20px;
+    background: #101d30;
+    border: 1px solid #365675;
+    border-radius: 12px;
+    color: #e2e8f0;
+}
+
+.hm-panel h3 {
+    color: #7dd3fc;
+    font-size: 19px;
+    margin: 18px 0 12px;
+}
+
+.hm-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.hm-controls label {
+    flex: 1;
+    min-width: 145px;
+    font-size: 12px;
+    color: #cbd5e1;
+}
+
+.hm-controls input,
+.hm-controls select {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 8px;
+}
+
+.hm-controls input[type="number"],
+.hm-controls select {
+    padding: 10px;
+    background: #172b45;
+    color: #e2e8f0;
+    border: 1px solid #365675;
+    border-radius: 6px;
+}
+
+.hm-controls input[type="range"] {
+    accent-color: #38bdf8;
+}
+
+.hm-controls strong {
+    display: block;
+    margin-top: 6px;
+    color: #38bdf8;
+    font-size: 12px;
+}
+
+.hm-panel button {
+    width: auto;
+    padding: 10px 15px;
+    margin: 0;
+    background: #183550;
+    color: #e2e8f0;
+    border: 1px solid #365675;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.hm-panel button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#hm-spin,
+#hm-read,
+#hm-next {
+    background: #166534;
+}
+
+#hm-write,
+#hm-guide {
+    background: #155e75;
+}
+
+#hm-reset,
+#hm-prev {
+    background: #7f1d1d;
+}
+
+.hm-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 16px 0;
+}
+
+.hm-stats > div {
+    background: #0b1424;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 14px;
+}
+
+.hm-stats small {
+    display: block;
+    color: #94a3b8;
+    font-size: 10px;
+    margin-bottom: 8px;
+}
+
+.hm-stats strong {
+    font-size: 15px;
+    color: #38bdf8;
+    overflow-wrap: anywhere;
+}
+
+#hm-result,
+#hm-guide-status {
+    padding: 15px;
+    margin: 14px 0;
+    background: #0b1424;
+    border-left: 3px solid #38bdf8;
+    font-size: 13px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.hm-progress {
+    height: 9px;
+    background: #334155;
+    border-radius: 7px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+#hm-progress-bar {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(
+        90deg, #0ea5e9, #22c55e
+    );
+    transition: width 0.2s;
+}
+
+#hm-assembly-list {
+    font-size: 13px;
+    line-height: 2;
+    padding-left: 25px;
+}
+
+.hm-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 18px 0;
+    font-size: 12px;
+}
+
+.hm-note {
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+
+    .hm-panel {
+        padding: 12px;
+    }
+
+    .hm-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
