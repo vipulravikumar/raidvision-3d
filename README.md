@@ -1,5 +1,7 @@
 # RAIDVision 3D
 
+[![Launch Live Demo](https://img.shields.io/badge/Launch-Live_Demo-0E7490?style=for-the-badge)](https://vipulravikumar.github.io/raidvision-3d/)
+
 **Interactive RAID Storage Simulation, Hardware Visualization and Adaptive CPU-GPU Recovery**
 
 Version 3.1.0 | JavaScript | Three.js | WebGPU | WebGL | Vite
